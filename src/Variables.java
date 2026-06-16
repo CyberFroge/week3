@@ -56,5 +56,15 @@ public class Variables {
 
         System.out.println(d);
 
+
+        //using printf
+
+        double salary = 800;
+
+        //int => %d
+        //string => %s
+        // float or double => %f
+        System.out.printf("My name is %s and I am %d years old. I take home %f Ghc", name,  age, salary);
+
     }
 }
